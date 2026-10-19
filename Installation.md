@@ -111,7 +111,7 @@ To install with the command prompt:
 
 cd C:\xampp
 rmdir htdocs
-git clone https://github.com/Rehike/Rehike htdocs
+git clone https://github.com/roganludwig27-alt/Rehike-Creator-Studio
 Now you should be able to go to localhost and see Rehike.
 
 ⚠️ Problem notice!! ⚠️ - macOS/Linux FS errors
